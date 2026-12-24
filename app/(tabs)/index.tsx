@@ -33,13 +33,13 @@ export default function App() {
         Go to Sign Up
       </Link>
 
-      <Link href="/(tabs)/subscriptions/spotify" className="mt-4 text-primary">
+      <Link href="/subscriptions/spotify" className="mt-4 text-primary">
         Spotify Subscription
       </Link>
 
       <Link
         href={{
-          pathname: "/(tabs)/subscriptions/[id]",
+          pathname: "/subscriptions/[id]",
           params: { id: "claude" },
         }}
         className="mt-2 text-primary"
