@@ -1,0 +1,8 @@
+- name: TypeScript check
+  run: yarn typecheck
+
+- name: ESLint check
+  run: yarn lint
+
+- name: Circular dependencies check
+  run: yarn cyclic:deps
