@@ -3,9 +3,11 @@
     "compilerOptions": {
       "baseUrl": ".",
       "paths": {
-        "@/*": ["./*"]
+        "@/*": [
+          "./*"
+        ]
       },
-      "moduleResolution": "bundler"
+      "moduleResolution": "node"
     }
   },
   "detectiveOptions": {

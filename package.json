@@ -10,7 +10,7 @@
     "web": "expo start --web",
     "lint": "expo lint",
     "typecheck": "tsc --noEmit",
-    "cyclic:deps": "madge --circular --extensions ts,tsx app",
+    "cyclic:deps": "madge --circular --extensions ts,tsx app constants",
     "verify": "yarn typecheck && yarn lint && yarn cyclic:deps"
   },
   "dependencies": {
